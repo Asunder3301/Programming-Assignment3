@@ -2,6 +2,7 @@
 //CISP 1010 W01
 //Programming assignment 3
 //15 October 2025
+//Description: This program outputs a menu: option 1 lets the user enter items with a price greater than zero, option 2 quits the program and outputs the total number of items entered by the user, the total price of the items, and the average price of the items.
 #include <iostream>
 #include <iomanip>
 
